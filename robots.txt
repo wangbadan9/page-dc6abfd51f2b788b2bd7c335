@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://cn.coolpiaoquan.cn/sitemap.xml
